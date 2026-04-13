@@ -1,0 +1,26 @@
+# Environnement Python virtuel
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Base de données locale (ne doit jamais être commitée)
+db/
+*.duckdb
+
+# Données brutes et propres (trop lourdes pour Git)
+data/raw/
+data/clean/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Système d'exploitation
+.DS_Store         # macOS
+Thumbs.db         # Windows
+desktop.ini       # Windows
+
+# IDE
+.vscode/
+.idea/
